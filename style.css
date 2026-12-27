@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+:root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+body { margin: 0; min-height: 100vh; color: #f7f7f8; background: radial-gradient(ellipse at 50% 0%, #25203b 0%, #101014 42%, #080809 100%); display: grid; place-items: center; padding: 24px; }
+.shell { width: 100%; max-width: 460px; }
+.card { padding: 38px 30px 26px; border: 1px solid #303039; border-radius: 24px; background: rgba(18,18,23,.92); box-shadow: 0 24px 90px rgba(0,0,0,.48); text-align: center; }
+.eyebrow { color: #aaa3ff; font-size: 11px; font-weight: 800; letter-spacing: .19em; }
+.avatar { width: 58px; height: 58px; margin: 22px auto 18px; display: grid; place-items: center; border-radius: 18px; background: #f5f5f5; color: #080809; font-size: 31px; font-weight: 900; }
+h1 { margin: 0; font-size: clamp(28px, 7vw, 36px); letter-spacing: -.045em; }
+.sub { margin: 12px auto 26px; max-width: 300px; color: #aaaab4; line-height: 1.55; font-size: 14px; }
+.profile { display: flex; align-items: center; gap: 12px; text-align: left; padding: 14px; margin-bottom: 16px; border: 1px solid #33333d; border-radius: 15px; background: #202027; }
+.profile-avatar { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg,#b6a8ff,#6855d9); color: white; font-size: 20px; font-weight: 800; }
+.profile-copy { display: grid; gap: 4px; flex: 1; }
+.profile-copy strong { font-size: 14px; }
+.profile-copy span { color: #9b9ba7; font-size: 12px; }
+.verified-dot { color: #aaa3ff; font-size: 20px; }
+.primary, .secondary { width: 100%; min-height: 50px; border-radius: 13px; display: flex; align-items: center; justify-content: center; gap: 9px; font-size: 14px; font-weight: 750; text-decoration: none; cursor: pointer; transition: transform .15s, opacity .15s; }
+.primary { background: #f5f5f7; color: #101014; }
+.secondary { margin-top: 10px; border: 1px solid #454451; background: #292733; color: #fff; }
+.primary:hover, .secondary:hover { transform: translateY(-1px); }
+.note { min-height: 34px; margin: 16px 4px 0; color: #9e9eaa; font-size: 12px; line-height: 1.5; }
+.footer { margin-top: 20px; color: #656570; font-size: 11px; }
+@media (max-width: 420px) { .card { padding: 30px 20px 22px; } }
